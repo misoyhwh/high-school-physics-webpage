@@ -1,0 +1,15 @@
+{
+  "name": "high-school-physics-webpage",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev-server.js",
+    "build": "node scripts/build.js",
+    "preview": "node scripts/preview.js",
+    "test": "node scripts/test-runner.js",
+    "lint": "node -e \"console.log('Configure ESLint when ready.')\"",
+    "format": "node -e \"console.log('Configure Prettier when ready.')\""
+  }
+}
+
